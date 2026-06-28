@@ -1,0 +1,31 @@
+{
+  "simulationNotice": "SIMULATED SECURITY TRAINING DATA ONLY. This is fictional demo material and is not connected to a real access-control system.",
+  "scenarioName": "The Northstar Badge Incident",
+  "source": "northstar-demo.invalid simulated badge log",
+  "events": [
+    {
+      "timestamp": "2026-06-28T09:13:42-07:00",
+      "badgeId": "DEMO-BADGE-1047",
+      "holder": "Fictional Trainee A",
+      "door": "Main Lobby Turnstile",
+      "result": "granted",
+      "note": "Normal entry in simulated scenario"
+    },
+    {
+      "timestamp": "2026-06-28T09:16:18-07:00",
+      "badgeId": "DEMO-BADGE-1047",
+      "holder": "Fictional Trainee A",
+      "door": "Engineering Corridor",
+      "result": "granted",
+      "note": "Coincides with simulated key-frame observation"
+    },
+    {
+      "timestamp": "2026-06-28T09:19:03-07:00",
+      "badgeId": "DEMO-BADGE-1047",
+      "holder": "Fictional Trainee A",
+      "door": "Server Room Antechamber",
+      "result": "denied",
+      "note": "After-hours access group mismatch in fictional data"
+    }
+  ]
+}

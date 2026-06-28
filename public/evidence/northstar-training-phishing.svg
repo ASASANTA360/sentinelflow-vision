@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Simulated security training phishing screenshot</title>
+  <desc id="desc">A fictional password reset email and mock login panel marked as simulated training material, using only invalid domains.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="warn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fb7185"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif}
+      .white{fill:#f8fafc}.muted{fill:#94a3b8}.soft{fill:#cbd5e1}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect x="54" y="42" width="1092" height="96" rx="12" fill="url(#warn)" opacity="0.96"/>
+  <text x="600" y="84" text-anchor="middle" font-size="27" font-weight="700" fill="#111827">SIMULATED SECURITY TRAINING - NOT A REAL LOGIN PAGE</text>
+  <text x="600" y="116" text-anchor="middle" font-size="18" fill="#111827">Fictional demo asset. Do not enter credentials. Domains use .invalid only.</text>
+  <rect x="72" y="174" width="690" height="510" rx="12" fill="#f8fafc"/>
+  <rect x="72" y="174" width="690" height="70" rx="12" fill="#e2e8f0"/>
+  <text x="106" y="216" font-size="25" font-weight="700" fill="#111827">Mail Preview - Training Inbox</text>
+  <text x="108" y="284" font-size="20" fill="#334155">From: Northstar Security Training &lt;notice@northstar-demo.invalid&gt;</text>
+  <text x="108" y="322" font-size="20" fill="#334155">To: trainee@northstar-demo.invalid</text>
+  <text x="108" y="360" font-size="22" font-weight="700" fill="#111827">Subject: Password reset request requires review</text>
+  <line x1="108" y1="388" x2="720" y2="388" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="108" y="432" font-size="20" fill="#334155">This fictional exercise asks you to review a password-reset message.</text>
+  <text x="108" y="466" font-size="20" fill="#334155">The button below is intentionally inert training content.</text>
+  <rect x="108" y="508" width="318" height="54" rx="8" fill="#2563eb"/>
+  <text x="267" y="543" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Review training page</text>
+  <text x="108" y="606" font-size="18" fill="#64748b">Visible URL: https://training-login.northstar-demo.invalid/reset</text>
+  <text x="108" y="638" font-size="18" fill="#64748b">Exercise ID: NORTHSTAR-BADGE-DEMO</text>
+  <rect x="812" y="174" width="316" height="510" rx="12" fill="#020617" stroke="#334155"/>
+  <text x="970" y="234" text-anchor="middle" font-size="24" font-weight="700" class="white">Mock Login Panel</text>
+  <rect x="852" y="280" width="236" height="48" rx="7" fill="#111827" stroke="#475569"/>
+  <text x="872" y="310" font-size="18" class="muted">username@example.invalid</text>
+  <rect x="852" y="350" width="236" height="48" rx="7" fill="#111827" stroke="#475569"/>
+  <text x="872" y="382" font-size="18" class="muted">password disabled</text>
+  <rect x="852" y="428" width="236" height="54" rx="8" fill="#334155"/>
+  <text x="970" y="462" text-anchor="middle" font-size="18" font-weight="700" class="soft">Disabled training control</text>
+  <text x="970" y="544" text-anchor="middle" font-size="18" class="muted">No form action</text>
+  <text x="970" y="574" text-anchor="middle" font-size="18" class="muted">No real brand</text>
+  <text x="970" y="604" text-anchor="middle" font-size="18" class="muted">No credential collection</text>
+</svg>

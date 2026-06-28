@@ -1,7 +1,7 @@
 import type { AgentCard, EvidenceShell } from "@/types";
 
 export const demoBoundary =
-  "Demo shell — analysis starts during hackathon.";
+  "Demo shell - analysis starts during hackathon.";
 
 export const plannedAgents: AgentCard[] = [
   {
@@ -48,23 +48,23 @@ export const plannedAgents: AgentCard[] = [
 
 export const evidenceShells: EvidenceShell[] = [
   {
-    title: "Phishing screenshot placeholder",
+    title: "Northstar training phishing screenshot",
     type: "Image",
-    state: "Prepared evidence preview for the live build.",
+    state: "Static demo material. Awaiting hackathon inference.",
   },
   {
-    title: "Video evidence lane",
+    title: "Simulated CCTV key frames",
     type: "Video",
-    state: "Awaiting hackathon inference pipeline.",
+    state: "Static demo material. Awaiting hackathon inference.",
   },
   {
     title: "Analyst notes",
     type: "Text",
-    state: "Prepared for live build annotations.",
+    state: "Static demo material. Awaiting hackathon inference.",
   },
   {
-    title: "Physical event context",
+    title: "Simulated badge telemetry",
     type: "Physical event",
-    state: "Prepared for live build context capture.",
+    state: "Static demo material. Awaiting hackathon inference.",
   },
 ];
