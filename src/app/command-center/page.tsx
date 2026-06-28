@@ -3,6 +3,7 @@ import { IncidentTimeline } from "@/components/IncidentTimeline";
 import { PageShell } from "@/components/PageShell";
 import { PerformancePlaceholder } from "@/components/PerformancePlaceholder";
 import { RiskScorePlaceholder } from "@/components/RiskScorePlaceholder";
+import { demoBoundary } from "@/lib/shell-data";
 
 export default function CommandCenterPage() {
   return (
@@ -10,7 +11,7 @@ export default function CommandCenterPage() {
       <section className="mx-auto max-w-7xl px-5 py-12">
         <div className="mb-8">
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-cyan-100">
-            Demo shell — analysis starts during hackathon.
+            {demoBoundary}
           </p>
           <h1 className="mt-3 text-4xl font-semibold text-white">Command center</h1>
           <p className="mt-3 max-w-3xl text-sm leading-6 text-slate-400">

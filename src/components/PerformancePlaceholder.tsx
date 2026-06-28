@@ -2,7 +2,7 @@ import { demoBoundary } from "@/lib/shell-data";
 
 export function PerformancePlaceholder() {
   return (
-    <section className="rounded-lg border border-white/10 bg-slate-950/70 p-6">
+    <section className="premium-card rounded-lg p-6">
       <h2 className="text-xl font-semibold text-white">Performance</h2>
       <div className="mt-5 grid gap-3 sm:grid-cols-3">
         {["Cerebras latency", "Agent parallelism", "Coordinator time"].map((metric) => (
@@ -12,7 +12,10 @@ export function PerformancePlaceholder() {
           </div>
         ))}
       </div>
-      <p className="mt-5 text-sm text-slate-400">{demoBoundary}</p>
+      <p className="mt-5 rounded border border-cyan-300/15 bg-cyan-300/[0.055] px-4 py-3 text-sm leading-6 text-cyan-50">
+        Live Cerebras timing will appear during hackathon.
+      </p>
+      <p className="mt-4 text-sm text-slate-400">{demoBoundary}</p>
     </section>
   );
 }

@@ -9,10 +9,10 @@ const navItems = [
 
 export function Navigation() {
   return (
-    <header className="sticky top-0 z-20 border-b border-white/10 bg-slate-950/82 backdrop-blur-xl">
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
+    <header className="sticky top-0 z-20 border-b border-white/10 bg-slate-950/85 backdrop-blur-xl">
+      <nav className="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
         <Link href="/" className="flex items-center gap-3">
-          <span className="flex size-10 items-center justify-center rounded border border-cyan-300/35 bg-cyan-300/10 text-sm font-bold text-cyan-100">
+          <span className="flex size-10 items-center justify-center rounded border border-cyan-300/35 bg-cyan-300/10 text-sm font-bold text-cyan-100 shadow-lg shadow-cyan-950/25">
             SF
           </span>
           <span>
@@ -22,12 +22,12 @@ export function Navigation() {
             <span className="block text-xs text-slate-400">Vision</span>
           </span>
         </Link>
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="flex w-full items-center gap-2 overflow-x-auto sm:w-auto">
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="rounded px-3 py-2 text-sm text-slate-300 transition hover:bg-white/8 hover:text-white"
+              className="shrink-0 rounded border border-transparent px-3 py-2 text-sm text-slate-300 transition hover:border-cyan-300/20 hover:bg-white/8 hover:text-white"
             >
               {item.label}
             </Link>
