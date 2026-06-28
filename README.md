@@ -1,41 +1,36 @@
 # SentinelFlow Vision
 
-SentinelFlow Vision is a pre-hackathon scaffold for a premium, multi-agent, multimodal enterprise incident-command platform. The planned live build will use `gemma-4-31b` through the Cerebras Inference API after kickoff.
+SentinelFlow Vision is a Next.js multi-agent, multimodal enterprise incident-command demo. The live hackathon build now implements real Cerebras inference with `gemma-4-31b` through the Cerebras OpenAI-compatible Chat Completions API.
 
-The current repository contains only a static Next.js UI shell, documentation, and safe simulated demo assets. It does not include Cerebras calls, model inference, agent orchestration, API routes, upload processing, video-frame extraction, risk scoring, latency measurements, generated findings, deployment, or secrets.
+The app accepts fictional incident text, a Base64 image screenshot, three browser-extracted video key frames, and simulated physical telemetry. Four specialist agents run in parallel, then one Coordinator Agent fuses their real JSON findings into the final incident verdict.
 
 ## Project Status
 
-- Current state: static pre-hackathon scaffold.
+- Current state: live Cerebras-powered analysis pipeline implemented.
 - Existing baseline tag: `pre-hackathon-scaffold`.
-- Current assets: safe documentation, architecture preview, and simulated evidence files.
-- Future hackathon work: real inference flow, strict outputs, live timing, specialist agents, coordinator pass, and error handling.
+- Model provider: Cerebras only.
+- Inference model: `gemma-4-31b`.
+- Demo assets: safe fictional Northstar training material.
+- Secrets: `CEREBRAS_API_KEY` is read server-side from `.env.local`; `.env.local` is ignored by Git.
 
-## Planned Multimodal Evidence Flow
+## Live Multimodal Evidence Flow
 
-SentinelFlow Vision is planned to accept several evidence lanes during the live build:
+SentinelFlow Vision accepts:
 
-- Suspicious text from analyst notes or a fictional email.
+- Suspicious text from analyst notes or a fictional message.
 - Image evidence such as a safe training phishing screenshot.
-- Video evidence converted into selected key frames, then sent as image evidence.
+- Video evidence converted in the browser into exactly three JPEG key frames.
 - Simulated physical telemetry for demo-only access-context reasoning.
 
-The planned agent bench is:
+The live agent bench is:
 
-- **Threat Agent**: Will evaluate suspicious intent, phishing indicators, and cyber escalation priority.
-- **Vision Evidence Agent**: Will inspect image evidence such as screenshots and extracted frames.
-- **Video Evidence Agent**: Will convert video evidence into selected key frames for image-input analysis.
-- **Physical Risk Agent**: Will reason over simulated facility, access, and physical-event context.
-- **Coordinator Agent**: Will merge agent outputs into a structured incident-command view.
+- **Threat Agent**: Evaluates suspicious intent, phishing indicators, and cyber escalation priority.
+- **Vision Evidence Agent**: Inspects screenshot and image evidence.
+- **Video Evidence Agent**: Reviews selected video key frames.
+- **Physical Risk Agent**: Reasons over simulated facility, access, and physical-event context.
+- **Coordinator Agent**: Merges specialist JSON outputs into the incident-command verdict.
 
-## Architecture Preview
-
-The planned architecture is documented as a static SVG:
-
-- [Architecture SVG](public/architecture/sentinelflow-vision-planned-architecture.svg)
-- [Architecture notes](docs/ARCHITECTURE.md)
-
-The diagram labels the planned Cerebras `gemma-4-31b` parallel agent layer as "Implemented during hackathon."
+All agent outputs use strict JSON-schema structured responses, and the UI labels measured per-call timing as **Live Cerebras response timing**.
 
 ## Documentation
 
@@ -43,29 +38,13 @@ The diagram labels the planned Cerebras `gemma-4-31b` parallel agent layer as "I
 - [Agent prompts and schemas](docs/AGENT_PROMPTS_AND_SCHEMAS.md)
 - [Demo scenario](docs/DEMO_SCENARIO.md)
 - [Hackathon build checklist](docs/HACKATHON_BUILD_CHECKLIST.md)
-- [Project plan](docs/PROJECT_PLAN.md)
 - [Hackathon build log](docs/HACKATHON_BUILD_LOG.md)
+- [Live demo runbook](docs/LIVE_DEMO_RUNBOOK.md)
+- [Project plan](docs/PROJECT_PLAN.md)
 
 ## Safe Demo-Material Notice
 
-All prepared evidence assets are fictional, simulated training/demo material. The phishing screenshot uses only `.invalid` domains and is visibly stamped as not a real login page. The CCTV frames are static SVG illustrations. The badge telemetry is simulated JSON and is not connected to a real access-control system.
-
-## Hackathon Build Boundary
-
-Real inference, orchestration, strict JSON outputs, latency metrics, and functional workflows will be implemented during the hackathon. All prepared UI data is labeled: **Demo shell - analysis starts during hackathon.**
-
-## Live Build Checklist
-
-- [ ] Cerebras client
-- [ ] `image_url` Base64 input
-- [ ] `reasoning_effort`
-- [ ] Structured output
-- [ ] `time_info` latency display
-- [ ] Parallel agent calls
-- [ ] Coordinator
-- [ ] Tests
-- [ ] Demo script
-- [ ] Deployment
+All prepared evidence assets are fictional, simulated training/demo material. The phishing screenshot uses only `.invalid` domains and is visibly stamped as not a real login page. The CCTV frames are static SVG illustrations that the browser converts to JPEG data URIs for analysis. The badge telemetry is simulated JSON and is not connected to a real access-control system.
 
 ## Local Development
 
@@ -74,32 +53,26 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed by Next.js. The available pages are:
-
-- `/`
-- `/analyze`
-- `/command-center`
-- `/about`
-
-## Project Structure
-
-```text
-docs/
-public/architecture/
-public/evidence/
-src/app/
-src/components/
-src/lib/
-src/types/
-```
+Open the local URL printed by Next.js. The main live workflow is available at `/analyze`.
 
 ## Environment
 
-Copy `.env.example` only when you are ready to add local secrets during the hackathon. The scaffold includes the variable name but no value:
+Create `.env.local` for local development:
 
 ```bash
-CEREBRAS_API_KEY=
+CEREBRAS_API_KEY=your_local_key
 ```
+
+Do not commit `.env.local`. The server route reads the key from `process.env.CEREBRAS_API_KEY`; client code never receives or renders it.
+
+## Verification
+
+```bash
+npm run lint
+npm run build
+```
+
+For a live demo, start the dev server, open `/analyze`, load the Northstar demo, and run live analysis.
 
 ## License
 

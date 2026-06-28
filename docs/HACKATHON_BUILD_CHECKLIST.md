@@ -12,16 +12,16 @@
 
 ## Live Build After Kickoff
 
-- [ ] Add Cerebras client configuration for the live build.
-- [ ] Use `gemma-4-31b` as the target model.
-- [ ] Convert prepared image evidence to `image_url` Base64 inputs.
-- [ ] Add video key-frame extraction for selected frames.
-- [ ] Configure `reasoning_effort` for planned calls.
-- [ ] Require strict structured outputs.
-- [ ] Run specialist agent calls in parallel.
-- [ ] Run one coordinator call after specialist outputs return.
-- [ ] Display real `time_info` latency from live responses.
-- [ ] Add error states for failed, slow, or invalid agent outputs.
+- [x] Add Cerebras client configuration for the live build.
+- [x] Use `gemma-4-31b` as the target model.
+- [x] Convert prepared image evidence to `image_url` Base64 inputs.
+- [x] Add video key-frame extraction for selected frames.
+- [x] Configure `reasoning_effort` for planned calls.
+- [x] Require strict structured outputs.
+- [x] Run specialist agent calls in parallel.
+- [x] Run one coordinator call after specialist outputs return.
+- [x] Display real `time_info` latency from live responses.
+- [x] Add error states for failed, slow, or invalid agent outputs.
 - [ ] Add human-review fallback when confidence is low or agent execution fails.
 
 ## Testing
@@ -30,17 +30,17 @@
 - [ ] Test image evidence conversion with safe demo assets.
 - [ ] Test key-frame extraction with approved demo video material created after kickoff.
 - [ ] Test coordinator fallback when one specialist fails.
-- [ ] Verify no secrets are committed.
-- [ ] Run `npm run lint`.
-- [ ] Run `npm run build`.
+- [x] Verify no secrets are committed.
+- [x] Run `npm run lint`.
+- [x] Run `npm run build`.
 
 ## Demo Preparation
 
 - [ ] Rehearse a 2-3 minute presenter flow.
-- [ ] Confirm every evidence item is labeled simulated training/demo material.
+- [x] Confirm every evidence item is labeled simulated training/demo material.
 - [ ] Confirm no real credentials, real company impersonation, or usable phishing content appears.
-- [ ] Confirm latency values come from real live responses, not placeholders.
-- [ ] Confirm the human-review decision is visible.
+- [x] Confirm latency values come from real live responses, not placeholders.
+- [x] Confirm the human-review decision is visible.
 
 ## Submission
 
